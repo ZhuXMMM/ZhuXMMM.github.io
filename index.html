@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Academic homepage of Xiaomeng Zhu / 朱晓萌. Research interests include multimodal foundation models, embodied intelligence, proactive perception, video understanding, scene graph reasoning, and affordance reasoning."
+    />
+    <meta
+      name="keywords"
+      content="Multimodal AI, Embodied Intelligence, Video Understanding, Scene Graph, Affordance Reasoning"
+    />
+    <title>Xiaomeng Zhu / 朱晓萌 | HKUST</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="profile">
+        <a class="avatar" aria-label="Xiaomeng Zhu portrait">
+          <img src="assets/xiaomeng-zhu-casual.jpg" alt="Xiaomeng Zhu" />
+        </a>
+
+        <h1>Xiaomeng Zhu / 朱晓萌</h1>
+        <p class="position">Ph.D. Student</p>
+        <p class="affiliation">Computer Science and Engineering<br />The Hong Kong University of Science and Technology</p>
+
+        <p class="email-line"><a href="mailto:xzhubr@connect.ust.hk">xzhubr@connect.ust.hk</a></p>
+        <p class="email-line"><a href="tel:+8613086665226">+86 130-8666-5226</a></p>
+
+        <div class="social-icons" aria-label="Academic links">
+          <a href="https://scholar.google.com/citations?user=XGkIlSYAAAAJ" target="_blank" rel="noreferrer">GS</a>
+          <a href="assets/xiaomeng-zhu-cv.pdf" target="_blank" rel="noreferrer">CV</a>
+          <a href="mailto:xzhubr@connect.ust.hk">@</a>
+        </div>
+      </header>
+
+      <main>
+        <section aria-labelledby="about-me">
+          <h2 id="about-me">About Me</h2>
+          <p>
+            I am currently a Ph.D. student at the Department of Computer Science and Engineering,
+            The Hong Kong University of Science and Technology (<a href="https://hkust.edu.hk/" target="_blank" rel="noreferrer">HKUST</a>),
+            supervised by Prof. Fangzhen Lin. Prior to my Ph.D. studies, I received my M.S. degree
+            from the Institute of Automation, Chinese Academy of Sciences (<a href="http://english.ia.cas.cn/" target="_blank" rel="noreferrer">CASIA</a>)
+            and the University of Chinese Academy of Sciences (<a href="https://english.ucas.ac.cn/" target="_blank" rel="noreferrer">UCAS</a>),
+            and my B.E. degree from the University of Electronic Science and Technology of China
+            (<a href="https://en.uestc.edu.cn/" target="_blank" rel="noreferrer">UESTC</a>), ranked 1/138.
+          </p>
+          <p>
+            My research focuses on <strong>multimodal foundation models</strong>,
+            <strong>embodied intelligence</strong>, <strong>proactive perception and decision-making</strong>,
+            <strong>video understanding</strong>, <strong>scene graph and temporal reasoning</strong>, and
+            <strong>task-oriented affordance reasoning</strong>. I am especially interested in building
+            agents that can understand evolving scenes, anticipate useful actions, and convert raw
+            videos into structured training data for embodied world models.
+          </p>
+          <p>
+            我目前是香港科技大学计算机科学与工程学院博士研究生，导师为林方真教授。我的研究方向包括多模态大模型、
+            具身智能、主动感知与决策、视频理解与预测、场景图及时序推理，以及任务导向的物体功能推理。
+          </p>
+        </section>
+
+        <section aria-labelledby="publications">
+          <h2 id="publications">Publications</h2>
+
+          <div class="publication-section">
+            <h3>Main Contributions</h3>
+            <ol class="bibliography">
+              <li>
+                <article class="pub-row">
+                  <div class="abbr">
+                    <figure class="teaser-frame">
+                      <img src="assets/papers/proact.jpg" alt="ProAct paper figure: ProAct-75 data and annotation pipeline" />
+                      <span class="badge">ICML</span>
+                    </figure>
+                  </div>
+                  <div class="pub-content">
+                    <h4>
+                      <a>ProAct: A Benchmark and Multimodal Framework for Structure-Aware Proactive Response</a>
+                    </h4>
+                    <p class="author">
+                      <strong>Xiaomeng Zhu</strong>, F. Zhu, W. Zhou, Y. Tian, Z. Hu, Y. Huang,
+                      Y. Guo, X. Wu, Z. Zhang, et al.
+                    </p>
+                    <p class="periodical"><em>International Conference on Machine Learning <strong>(ICML)</strong>, 2026.</em></p>
+                    <div class="links">
+                      <button class="btn" type="button" data-toggle="proact-abstract">Abstract</button>
+                      <button class="btn" type="button" data-toggle="proact-bibtex">BibTeX</button>
+                    </div>
+                    <div class="toggle-content" id="proact-abstract">
+                      <p>
+                        ProAct studies proactive embodied agents that continuously monitor video,
+                        decide when to intervene, and select actions under explicit task-graph
+                        constraints. The benchmark covers 75 tasks, 5,383 videos, and 91,581
+                        step-level annotations.
+                      </p>
+                    </div>
+                    <pre class="toggle-content bibtex" id="proact-bibtex">@inproceedings{zhu2026proact,
+  title={ProAct: A Benchmark and Multimodal Framework for Structure-Aware Proactive Response},
+  author={Zhu, Xiaomeng and Zhu, F. and Zhou, W. and Tian, Y. and others},
+  booktitle={International Conference on Machine Learning},
+  year={2026}
+}</pre>
+                  </div>
+                </article>
+              </li>
+
+              <li>
+                <article class="pub-row">
+                  <div class="abbr">
+                    <figure class="teaser-frame">
+                      <img src="assets/papers/ootsm.jpg" alt="OOTSM paper figure: decoupled scene graph anticipation framework" />
+                      <span class="badge">IEEE TMM</span>
+                    </figure>
+                  </div>
+                  <div class="pub-content">
+                    <h4><a>OOTSM: A Decoupled Linguistic Framework for Effective Scene Graph Anticipation</a></h4>
+                    <p class="author"><strong>Xiaomeng Zhu</strong>, C. Wang, H. Wang, X. Liu, F. Lin</p>
+                    <p class="periodical"><em>IEEE Transactions on Multimedia <strong>(TMM)</strong>, Minor Revision.</em></p>
+                    <div class="links">
+                      <button class="btn" type="button" data-toggle="ootsm-abstract">Abstract</button>
+                      <button class="btn" type="button" data-toggle="ootsm-bibtex">BibTeX</button>
+                    </div>
+                    <div class="toggle-content" id="ootsm-abstract">
+                      <p>
+                        OOTSM decouples scene graph anticipation into future object inference and
+                        object-oriented relation reasoning, using linguistic reasoning and temporal
+                        transition constraints to improve long-tail and future-dynamic predictions.
+                      </p>
+                    </div>
+                    <pre class="toggle-content bibtex" id="ootsm-bibtex">@article{zhu2026ootsm,
+  title={OOTSM: A Decoupled Linguistic Framework for Effective Scene Graph Anticipation},
+  author={Zhu, Xiaomeng and Wang, C. and Wang, H. and Liu, X. and Lin, F.},
+  journal={IEEE Transactions on Multimedia},
+  year={2026}
+}</pre>
+                  </div>
+                </article>
+              </li>
+
+              <li>
+                <article class="pub-row">
+                  <div class="abbr">
+                    <figure class="teaser-frame">
+                      <img src="assets/papers/affordx.jpg" alt="Afford-X paper figure: affordance reasoning examples and datasets" />
+                      <span class="badge">TPAMI</span>
+                    </figure>
+                  </div>
+                  <div class="pub-content">
+                    <h4><a>Afford-X: Generalizable and Slim Affordance Reasoning for Task-Oriented Manipulation</a></h4>
+                    <p class="author">
+                      <strong>Xiaomeng Zhu</strong><sup>*</sup>, Y. Li<sup>*</sup>, L. Cui, P. Li,
+                      H. Gao, Y. Zhu, H. Zhao
+                      <span class="equal-note">* Equal contribution.</span>
+                    </p>
+                    <p class="periodical"><em>IEEE Transactions on Pattern Analysis and Machine Intelligence <strong>(TPAMI)</strong>, Major Revision.</em></p>
+                    <div class="links">
+                      <button class="btn" type="button" data-toggle="afford-abstract">Abstract</button>
+                      <button class="btn" type="button" data-toggle="afford-bibtex">BibTeX</button>
+                    </div>
+                    <div class="toggle-content" id="afford-abstract">
+                      <p>
+                        Afford-X asks which object can fulfill a given task or function rather than
+                        simply matching a noun query. It introduces lightweight VLM modules to reduce
+                        noun bias and improve generalization to unseen tasks.
+                      </p>
+                    </div>
+                    <pre class="toggle-content bibtex" id="afford-bibtex">@article{zhu2026affordx,
+  title={Afford-X: Generalizable and Slim Affordance Reasoning for Task-Oriented Manipulation},
+  author={Zhu, Xiaomeng and Li, Y. and Cui, L. and Li, P. and Gao, H. and Zhu, Y. and Zhao, H.},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  year={2026}
+}</pre>
+                  </div>
+                </article>
+              </li>
+
+              <li>
+                <article class="pub-row">
+                  <div class="abbr">
+                    <figure class="teaser-frame">
+                      <img src="assets/papers/mgml.jpg" alt="MGML paper figure: momentum group meta-learning framework" />
+                      <span class="badge">Neuro</span>
+                    </figure>
+                  </div>
+                  <div class="pub-content">
+                    <h4><a>MGML: Momentum Group Meta-Learning for Few-Shot Image Classification</a></h4>
+                    <p class="author"><strong>Xiaomeng Zhu</strong>, S. Li</p>
+                    <p class="periodical"><em>Neurocomputing, Vol. 514, pp. 351-361, 2022.</em></p>
+                    <div class="links">
+                      <button class="btn" type="button" data-toggle="mgml-abstract">Abstract</button>
+                      <button class="btn" type="button" data-toggle="mgml-bibtex">BibTeX</button>
+                    </div>
+                    <div class="toggle-content" id="mgml-abstract">
+                      <p>
+                        MGML studies few-shot image classification through momentum group
+                        meta-learning, improving representation adaptation when only limited labeled
+                        examples are available.
+                      </p>
+                    </div>
+                    <pre class="toggle-content bibtex" id="mgml-bibtex">@article{zhu2022mgml,
+  title={MGML: Momentum Group Meta-Learning for Few-Shot Image Classification},
+  author={Zhu, Xiaomeng and Li, S.},
+  journal={Neurocomputing},
+  volume={514},
+  pages={351--361},
+  year={2022}
+}</pre>
+                  </div>
+                </article>
+              </li>
+            </ol>
+          </div>
+
+          <div class="publication-section">
+            <h3>Others</h3>
+            <ol class="bibliography compact">
+              <li>
+                <article class="pub-row">
+                  <div class="abbr">
+                    <figure class="teaser-frame">
+                      <img src="assets/papers/tom.jpg" alt="Theory of Mind paper first-page thumbnail" />
+                      <span class="badge">AAAI</span>
+                    </figure>
+                  </div>
+                  <div class="pub-content">
+                    <h4><a>A Computable Game-Theoretic Framework for Multi-Agent Theory of Mind</a></h4>
+                    <p class="author">F. Zhu, Y. Pan, <strong>Xiaomeng Zhu</strong>, F. Lin</p>
+                    <p class="periodical"><em>AAAI 2025 Workshop on Multi-Agent AI.</em></p>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article class="pub-row">
+                  <div class="abbr">
+                    <figure class="teaser-frame">
+                      <img src="assets/papers/ecog.jpg" alt="EcoG paper figure: egocentric co-speech grounding task overview" />
+                      <span class="badge">arXiv</span>
+                    </figure>
+                  </div>
+                  <div class="pub-content">
+                    <h4><a>Listening with the Eyes: Benchmarking Egocentric Co-Speech Grounding across Space and Time</a></h4>
+                    <p class="author">W. Zhou, X. Xiong, Z. Hu, <strong>Xiaomeng Zhu</strong>, C. Zhao, H. Dong, Z. Zhang, M. Tang, J. Wang</p>
+                    <p class="periodical"><em>arXiv:2603.07966, 2026.</em></p>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article class="pub-row">
+                  <div class="abbr">
+                    <figure class="teaser-frame">
+                      <img src="assets/papers/plan-right.jpg" alt="Plan Right paper figure: BDDL data construction and symbolic verification pipeline" />
+                      <span class="badge">ARR</span>
+                    </figure>
+                  </div>
+                  <div class="pub-content">
+                    <h4><span class="pub-title-static">Plan Right, Then Plan Tight: Symbolic RL for Efficient Embodied Reasoning</span></h4>
+                    <p class="author">X. Shi, <strong>Xiaomeng Zhu</strong>, Y. Huang, Y. Tian, Y. Guo, Z. Sun, L. Yin, Y. Zhou</p>
+                    <p class="periodical"><em>ACL ARR 2026 May, in submission to EMNLP.</em></p>
+                  </div>
+                </article>
+              </li>
+              <li>
+                <article class="pub-row">
+                  <div class="abbr">
+                    <figure class="teaser-frame">
+                      <img src="assets/papers/aero.jpg" alt="Aeroengine performance prediction paper figure: physical-embedded prediction framework" />
+                      <span class="badge">TAES</span>
+                    </figure>
+                  </div>
+                  <div class="pub-content">
+                    <h4><a>Aeroengine Performance Prediction Using a Physical-Embedded Data-Driven Method</a></h4>
+                    <p class="author">T. Mo, S. Dai, A. Fu, <strong>Xiaomeng Zhu</strong>, S. Li</p>
+                    <p class="periodical"><em>IEEE Transactions on Aerospace and Electronic Systems, 2025.</em></p>
+                  </div>
+                </article>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <section aria-labelledby="research">
+          <h2 id="research">Research</h2>
+          <ul>
+            <li>
+              <strong>Proactive embodied agents:</strong> multimodal frameworks for recognizing
+              intervention opportunities and selecting proactive actions from continuous video.
+            </li>
+            <li>
+              <strong>Video scene understanding for world models:</strong> action-segment extraction,
+              boundary localization, structured sample generation, and quality inspection for
+              embodied intelligence data production.
+            </li>
+            <li>
+              <strong>Affordance reasoning:</strong> task-oriented object-function grounding for
+              manipulation and open-world visual reasoning.
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="education">
+          <h2 id="education">Education</h2>
+          <ul>
+            <li><strong>HKUST</strong>, Ph.D. student in Computer Science and Engineering, 2024.09 - Present.</li>
+            <li><strong>UCAS / CASIA</strong>, M.S. in Pattern Recognition, 2021.09 - 2024.06.</li>
+            <li><strong>UESTC</strong>, B.E. in Automation, Yingcai Honors Class, ranked 1/138, 2017.09 - 2021.06.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="experience">
+          <h2 id="experience">Experience</h2>
+          <ul>
+            <li><strong>Tencent Robotics X</strong>, Research Intern, 2025.06 - Present.</li>
+            <li><strong>Peking University, School of Artificial Intelligence</strong>, Algorithm Intern, 2023.05 - 2025.02.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="awards">
+          <h2 id="awards">Awards</h2>
+          <ul>
+            <li>National Scholarship, undergraduate, two times; UCAS Graduate Academic Scholarship.</li>
+            <li>National First Prize, National Undergraduate Intelligent Car Competition.</li>
+            <li>Sichuan Province Outstanding Graduate; Tang Lixin Scholarship.</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
