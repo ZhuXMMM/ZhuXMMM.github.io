@@ -170,6 +170,29 @@ li {
   margin-bottom: 8px;
 }
 
+.news-list {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.news-list li {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.news-date {
+  color: var(--blue);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.news-list a {
+  font-weight: 700;
+}
+
 .publication-section {
   margin-top: 8px;
 }
@@ -646,5 +669,10 @@ li {
 
   .pub-content h4 {
     font-size: 16px;
+  }
+
+  .news-list li {
+    grid-template-columns: 1fr;
+    gap: 2px;
   }
 }
